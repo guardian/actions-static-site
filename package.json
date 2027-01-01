@@ -27,7 +27,7 @@
   "prettier": "@guardian/prettier",
   "dependencies": {
     "@actions/core": "3.0.1",
-    "esbuild": "^0.28.1"
+    "esbuild": "^0.28.2"
   },
   "devDependencies": {
     "@guardian/aws-account-setup": "github:guardian/aws-account-setup#shared@1.0.0",
